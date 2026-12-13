@@ -481,3 +481,5 @@ ru.sut.stego.exception.SteganographyException: РР·РѕР±СЂР°Р¶РµРЅРёРµ РЅРµ Р·Р°Р
 2026-12-13 01:14:54.291 [JavaFX Application Thread] INFO  ru.sut.stego.service.BmpCodec - Р—Р°РіСЂСѓР¶РµРЅ BMP: 73x65, 24 Р±РёС‚/РїРёРєСЃРµР»СЊ, Р±Р°Р№С‚ РґР°РЅРЅС‹С…: 14300
 2026-12-13 02:16:29.216 [Test worker] INFO  ru.sut.stego.service.LsbSteganographyService - Вложено 82 байт текста (688 бит)
 2026-12-13 02:16:29.222 [Test worker] INFO  ru.sut.stego.service.LsbSteganographyService - Извлечено 82 байт текста
+2026-12-13 12:59:05.502 [JavaFX Application Thread] INFO  ru.sut.stego.MainApp - Инициализация приложения
+2026-12-13 12:59:06.011 [JavaFX Application Thread] INFO  ru.sut.stego.ui.MainController - Главное окно приложения запущено

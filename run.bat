@@ -2,14 +2,17 @@
 chcp 65001 >nul
 cd /d "%~dp0"
 
-if not exist "run.bat" (
-    echo [ERROR] run.bat not found in %cd%
-    pause
-    exit /b 1
+if not exist "build\libs\StegoBmpApp-1.0-all.jar" (
+    echo JAR not found, building fatJar...
+    call gradlew.bat fatJar
+    if errorlevel 1 (
+        echo [ERROR] Build failed.
+        pause
+        exit /b 1
+    )
 )
 
-echo Starting StegoBmpApp via Gradle...
-call run.bat run
+java -Dfile.encoding=UTF-8 -jar "build\libs\StegoBmpApp-1.0-all.jar"
 
 if errorlevel 1 (
     echo.
