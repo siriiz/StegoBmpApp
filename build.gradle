@@ -1,10 +1,10 @@
+import java.nio.charset.Charset
 import org.gradle.external.javadoc.JavadocMemberLevel
 
 plugins {
     id 'java'
     id 'application'
 }
-
 group = 'ru.sut.stego'
 version = '1.0'
 
@@ -53,29 +53,14 @@ javadoc {
     options.addStringOption('Xdoclint:none', '-quiet')
 }
 
-task fatJar(type: Jar) {
-    group = 'build'
-    description = 'Assembles an executable JAR archive with dependencies into build/app'
-    archiveClassifier = 'all'
-    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-    destinationDirectory = file('app')
-
+jar {
+    dependsOn javadoc
     manifest {
-        attributes 'Main-Class': 'ru.sut.stego.Launcher'
+        attributes 'Main-Class': 'ru.sut.stego.Launcher',
+                'Multi-Release': 'true'
     }
-
-    from(sourceSets.main.output)
-    dependsOn configurations.runtimeClasspath
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from {
         configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
     }
-}
-
-tasks.register('runFatJar', JavaExec) {
-    group = 'application'
-    description = 'Builds and runs the fat JAR from the build/app folder'
-    dependsOn fatJar
-    mainClass = 'ru.sut.stego.Launcher'
-    classpath = files("app/StegoBmpApp-1.0-all.jar")
-    jvmArgs '-Dfile.encoding=UTF-8'
 }

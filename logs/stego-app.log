@@ -483,3 +483,7 @@ ru.sut.stego.exception.SteganographyException: РР·РѕР±СЂР°Р¶РµРЅРёРµ РЅРµ Р·Р°Р
 2026-12-13 02:16:29.222 [Test worker] INFO  ru.sut.stego.service.LsbSteganographyService - Извлечено 82 байт текста
 2026-12-13 12:59:05.502 [JavaFX Application Thread] INFO  ru.sut.stego.MainApp - Инициализация приложения
 2026-12-13 12:59:06.011 [JavaFX Application Thread] INFO  ru.sut.stego.ui.MainController - Главное окно приложения запущено
+2026-12-13T15:44:07,146 INFO  ru.sut.stego.MainApp - РРЅРёС†РёР°Р»РёР·Р°С†РёСЏ РїСЂРёР»РѕР¶РµРЅРёСЏ
+2026-12-13T15:44:07,526 INFO  ru.sut.stego.ui.MainController - Р“Р»Р°РІРЅРѕРµ РѕРєРЅРѕ РїСЂРёР»РѕР¶РµРЅРёСЏ Р·Р°РїСѓС‰РµРЅРѕ
+2026-12-13T16:01:42,982 INFO  ru.sut.stego.MainApp - РРЅРёС†РёР°Р»РёР·Р°С†РёСЏ РїСЂРёР»РѕР¶РµРЅРёСЏ
+2026-12-13T16:01:43,327 INFO  ru.sut.stego.ui.MainController - Р“Р»Р°РІРЅРѕРµ РѕРєРЅРѕ РїСЂРёР»РѕР¶РµРЅРёСЏ Р·Р°РїСѓС‰РµРЅРѕ
