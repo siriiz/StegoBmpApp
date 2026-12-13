@@ -11,8 +11,6 @@
 
 Для сборки в терминале установите `JAVA_HOME` на каталог JDK 17 и выполните `.\gradlew.bat fatJar`. JAR находится в `build/app/` (`StegoBmpApp-1.0-all.jar`).
 
-## Основные модули и тесты
+## Тестовые изображения и проверка извлечения
 
-* `ru.sut.stego.BmpCodec` и `ru.sut.stego.LsbSteganography` — чтение/запись BMP и внедрение/извлечение данных методом LSB.
-* `src/main/resources/log4j2.xml` — конфигурация логирования в кодировке UTF-8.
-* `src/test/java/ru/sut/stego/LsbSteganographyTest` — модульные тесты (`.\gradlew.bat test`).
+В папке с тестовыми BMP-файлами лежат исходный контейнер (`original.bmp`) и изображение со скрытым сообщением (`stego_secret.bmp`). Для быстрой проверки извлечения откройте `stego_secret.bmp` в приложении и проверьте извлечённый текст (например, контрольный текст про северное сияние).
